@@ -1,0 +1,5 @@
+model,threshold,accuracy,precision,recall,f1,roc_auc
+Logistic Regression,0.5,0.66,0.168,0.51,0.253,0.633
+Random Forest,0.5,0.672,0.177,0.521,0.264,0.649
+XGBoost,0.45,0.562,0.157,0.664,0.255,0.656
+LightGBM,0.5,0.686,0.183,0.514,0.269,0.652
