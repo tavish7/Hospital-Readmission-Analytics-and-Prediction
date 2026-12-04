@@ -1,6 +1,6 @@
 # Hospital Readmission Analytics & Prediction
 
-End-to-end analytics project that turns raw hospital encounter data into **actionable readmission insights** and a **deployable risk-scoring model**, with an executive **Power BI–style dashboard** for care operations and quality teams.
+End-to-end analytics project that turns raw hospital encounter data into **actionable readmission insights** and a **deployable risk-scoring model**, with an executive **Power BI dashboard** for care operations and quality teams.
 
 | | |
 |---|---|
